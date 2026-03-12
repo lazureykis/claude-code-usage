@@ -22,10 +22,19 @@ python3 get_usage.py 2026-03-11 # specific date
     "opus": 66710,
     "haiku": 11573
   },
+  "total_cost_usd": 12.34,
+  "cost_by_model_usd": {
+    "opus": 11.50,
+    "haiku": 0.84
+  },
   "messages": 481,
   "sessions": 3
 }
 ```
+
+## Pricing
+
+Cost is estimated using [Anthropic's published pricing](https://docs.anthropic.com/en/docs/about-claude/models). Cache read tokens are 0.1x and cache write tokens are 1.25x the base input price.
 
 ## How It Works
 
