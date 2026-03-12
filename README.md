@@ -1,12 +1,18 @@
 # Claude Code Usage
 
-A Python script that reads Claude Code session JSONL files to compute real-time daily token consumption. Designed to feed an ESP32-based device that displays usage on screen.
+Reads Claude Code session JSONL files to compute real-time daily token consumption. Available as both Python and Rust. Designed to feed an ESP32-based device that displays usage on screen.
 
 ## Usage
 
 ```bash
+# Python
 python3 get_usage.py            # today's usage
 python3 get_usage.py 2026-03-11 # specific date
+
+# Rust
+cargo build --release
+./target/release/claude-code-usage            # today's usage
+./target/release/claude-code-usage 2026-03-11 # specific date
 ```
 
 ## Output
@@ -42,4 +48,5 @@ Scans all `~/.claude/projects/**/*.jsonl` session files for `assistant` messages
 
 ## Requirements
 
-Python 3.10+ (stdlib only, no dependencies).
+- **Python:** 3.10+ (stdlib only, no dependencies)
+- **Rust:** 1.70+ (`cargo build --release`)
